@@ -1,0 +1,69 @@
+# Shopping List — Harris Teeter — Dec 23, 2026 (for Christmas Day, Fri Dec 25)
+
+_Estimated total: ~$195 with Harris Teeter's whole tenderloin, ~$220 with Costco's peeled one | Trip soft limit: $200.00_
+⚠️ Budget warning: right at the soft limit, and ~$20 over with the Costco tenderloin. The beef is about half the total.
+
+**Head count (assumed): about 8 people at both meals.** Every recipe is at 1x. For 12, buy 1.5x; for 16, buy 2x.
+
+## Menu and sources
+
+| Meal | Dish | Source | Makes |
+|---|---|---|---|
+| Brunch | French Toast Casserole (`recipes/french-toast-casserole.md`) | [NYT Cooking](https://cooking.nytimes.com/recipes/1024486-french-toast-casserole) | 8 |
+| Brunch | Breakfast sausage and fresh fruit, as on Dec 12 | No recipe | ~8 |
+| Later | Roasted Beef Tenderloin (`recipes/roasted-beef-tenderloin.md`) | [NYT Cooking](https://cooking.nytimes.com/recipes/1023741-roasted-beef-tenderloin) (ingredients from a [saved copy](https://www.copymethat.com/r/7O8ERzLKY/roasted-beef-tenderloin/)) | ~8 at 1/2 lb each |
+| Later | Southern Macaroni and Cheese — **a guess, see below** | [NYT Cooking](https://cooking.nytimes.com/recipes/1020515-southern-macaroni-and-cheese) (ingredients from the [syndicated version](https://thenightly.com.au/lifestyle/food/the-new-york-times-recipe-southern-macaroni-and-cheese-c-20142016)) | 8–10 |
+| Later | Lemon-Garlic Kale Salad (`recipes/lemon-garlic-kale-salad.md`) | [NYT Cooking](https://cooking.nytimes.com/recipes/1015707-lemon-garlic-kale-salad) | 8 |
+
+## Produce
+- [ ] Kale — 3 bunches, for 10–12 oz trimmed leaves (salad) — ~$7.50
+- [ ] Lemons — 4, for 1/3 cup juice (salad) — ~$2.00
+- [ ] Strawberries — 1 lb (fruit) — ~$4.00
+- [ ] Blueberries — 1 pint (fruit) — ~$4.00
+- [ ] Seedless grapes — 2 lb; quarter lengthwise for toddlers (fruit) — ~$5.00
+- [ ] Bananas — 1 bunch (fruit) — ~$1.50
+- [ ] Parsley — 1 bunch, optional (tenderloin garnish) — ~$1.50
+
+## Meat
+- [ ] Whole beef tenderloin — 4 lb **after** trimming; ask the butcher to trim and tie it
+  - Harris Teeter: untrimmed, ~6.4 lb whole — ~$96 at $14.99/lb (sale price online, confirm it's still on)
+  - Or Costco: already peeled, ~4 lb — ~$120 at $29.99/lb (Dec 22 email)
+- [ ] Breakfast sausage, patties or links — 1.5 lb (brunch) — ~$8.00
+
+## Dairy & Eggs
+- [ ] Lactaid whole milk — 4 cups: 2 French toast + 2 mac; half gallon — ~$4.00
+- [ ] Eggs — 8 large: 6 French toast + 2 mac; 1 dozen or 18 ct — ~$5.50
+- [ ] Unsalted butter — 15 tbsp: 5 French toast + 8 mac + 2 tenderloin; 1 lb — ~$5.50
+- [ ] Extra-sharp cheddar — 16 oz, 4 cups shredded (mac) — ~$5.50
+- [ ] Colby Jack — 8 oz, 2 cups shredded (mac) — ~$3.00
+- [ ] Parmesan — ~5 oz, 1 1/2 cups grated, optional (salad) — ~$6.00
+
+## Bakery
+- [ ] French bread — 1 large loaf; buy it Dec 23 so it goes stale (French toast) — ~$4.00
+- [ ] Rolls — 1–2 packs, optional (for the sliced beef) — ~$5.00
+
+## Dry Goods & Pantry
+- [ ] Elbow macaroni — 1 lb (mac) — ~$2.00
+- [ ] Sliced almonds — 2 cups, ~8 oz (salad) — ~$6.00
+- [ ] Light brown sugar — 3/4 cup (French toast) — ~$2.50
+- [ ] Horseradish sauce — 1 jar (tenderloin) — ~$4.00
+- [ ] Extra-virgin olive oil — 1 1/2 cups (salad); buy a bottle unless you have that much — ~$12.00
+
+## Check at home first
+- Garlic (4 cloves), kosher salt, black pepper
+- Vanilla (1 1/2 tsp), cinnamon (1 1/2 tsp), maple syrup
+- Soy sauce (1 tbsp), Worcestershire (2 tsp), granulated sugar (1 tsp)
+- Brown sugar left over from Dec 12
+
+## If the Thanksgiving mac was the Velveeta one
+That's NYT's Creamy Baked Macaroni and Cheese ([saved copy](https://www.copymethat.com/r/SUpULeIVK/creamy-baked-macaroni-and-cheese/)). Change the list like this:
+- Skip the Colby Jack, and buy 6 eggs instead of 8
+- Milk: 8 cups total, so a full half gallon
+- Add 8 oz Velveeta, 4 oz Pecorino Romano, 1/2 cup flour, dry mustard, onion powder, cayenne
+
+## Notes
+- This assumes the French toast brunch replaces the Buttery Breakfast Casserole planned earlier, so nothing for that casserole is here.
+- Lactose-free (`config.yaml`): Lactaid covers the milk. Cheddar, Colby Jack and Parmesan are low in lactose but not free of it. The butter is regular.
+
+## Price Watch
+Milk, egg, butter, cheddar and lemon prices are based on Apr–May 2026 receipts (over 60 days old). Beef prices were looked up Dec 22. Everything else is a rough estimate. `pantry.yaml` was last updated 2026-05-02, so nothing was subtracted as on hand.
