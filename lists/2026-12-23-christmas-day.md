@@ -1,58 +1,58 @@
 # Shopping List — Harris Teeter — Dec 23, 2026 (for Christmas Day, Fri Dec 25)
 
-_Estimated total: ~$195 with Harris Teeter's whole tenderloin, ~$220 with Costco's peeled one | Trip soft limit: $200.00_
-⚠️ Budget warning: right at the soft limit, and ~$20 over with the Costco tenderloin. The beef is about half the total.
+_Estimated total: ~$185 with Harris Teeter's whole tenderloin, ~$210 with Costco's peeled one | Trip soft limit: $200.00_
+⚠️ Budget warning: ~$15 under the soft limit with the Harris Teeter tenderloin, ~$10 over with Costco's. The beef is about half the total.
 
-**Head count (assumed): about 8 people at both meals.** Every recipe is at 1x. For 12, buy 1.5x; for 16, buy 2x.
+**Head count: 6 people at both meals.** The French toast and mac stay at a full batch, because each fills one 9x13 pan; expect leftovers. The beef and kale salad are at 3/4.
 
 ## Menu and sources
 
 | Meal | Dish | Source | Makes |
 |---|---|---|---|
-| Brunch | French Toast Casserole (`recipes/french-toast-casserole.md`) | [NYT Cooking](https://cooking.nytimes.com/recipes/1024486-french-toast-casserole) | 8 |
-| Brunch | Breakfast sausage and fresh fruit, as on Dec 12 | No recipe | ~8 |
-| Later | Roasted Beef Tenderloin (`recipes/roasted-beef-tenderloin.md`) | [NYT Cooking](https://cooking.nytimes.com/recipes/1023741-roasted-beef-tenderloin) (ingredients from a [saved copy](https://www.copymethat.com/r/7O8ERzLKY/roasted-beef-tenderloin/)) | ~8 at 1/2 lb each |
-| Later | Southern Macaroni and Cheese — **a guess, see below** | [NYT Cooking](https://cooking.nytimes.com/recipes/1020515-southern-macaroni-and-cheese) (ingredients from the [syndicated version](https://thenightly.com.au/lifestyle/food/the-new-york-times-recipe-southern-macaroni-and-cheese-c-20142016)) | 8–10 |
-| Later | Lemon-Garlic Kale Salad (`recipes/lemon-garlic-kale-salad.md`) | [NYT Cooking](https://cooking.nytimes.com/recipes/1015707-lemon-garlic-kale-salad) | 8 |
+| Brunch | French Toast Casserole (`recipes/french-toast-casserole.md`) | [NYT Cooking](https://cooking.nytimes.com/recipes/1024486-french-toast-casserole) | 8 (full batch) |
+| Brunch | Breakfast sausage and fresh fruit, as on Dec 12 | No recipe | 6 |
+| Later | Roasted Beef Tenderloin (`recipes/roasted-beef-tenderloin.md`) | [NYT Cooking](https://cooking.nytimes.com/recipes/1023741-roasted-beef-tenderloin) (ingredients from a [saved copy](https://www.copymethat.com/r/7O8ERzLKY/roasted-beef-tenderloin/)) | 6 at 1/2 lb each (3/4 batch) |
+| Later | Southern Macaroni and Cheese — **a guess, see below** | [NYT Cooking](https://cooking.nytimes.com/recipes/1020515-southern-macaroni-and-cheese) (ingredients from the [syndicated version](https://thenightly.com.au/lifestyle/food/the-new-york-times-recipe-southern-macaroni-and-cheese-c-20142016)) | 8–10 (full batch) |
+| Later | Lemon-Garlic Kale Salad (`recipes/lemon-garlic-kale-salad.md`) | [NYT Cooking](https://cooking.nytimes.com/recipes/1015707-lemon-garlic-kale-salad) | 6 (3/4 batch) |
 
 ## Produce
-- [ ] Kale — 3 bunches, for 10–12 oz trimmed leaves (salad) — ~$7.50
-- [ ] Lemons — 4, for 1/3 cup juice (salad) — ~$2.00
+- [ ] Kale — 2 large bunches, for 8–9 oz trimmed leaves (salad) — ~$5.00
+- [ ] Lemons — 3, for 1/4 cup juice (salad) — ~$1.50
 - [ ] Strawberries — 1 lb (fruit) — ~$4.00
 - [ ] Blueberries — 1 pint (fruit) — ~$4.00
-- [ ] Seedless grapes — 2 lb; quarter lengthwise for toddlers (fruit) — ~$5.00
+- [ ] Seedless grapes — 1 1/2 lb; quarter lengthwise for toddlers (fruit) — ~$3.75
 - [ ] Bananas — 1 bunch (fruit) — ~$1.50
 - [ ] Parsley — 1 bunch, optional (tenderloin garnish) — ~$1.50
 
 ## Meat
-- [ ] Whole beef tenderloin — 4 lb **after** trimming; ask the butcher to trim and tie it
+- [ ] Whole beef tenderloin — 3 lb **after** trimming; ask the butcher to trim and tie it. A whole one yields more than that, so freeze the extra or ask about a 3 lb piece
   - Harris Teeter: untrimmed, ~6.4 lb whole — ~$96 at $14.99/lb (sale price online, confirm it's still on)
   - Or Costco: already peeled, ~4 lb — ~$120 at $29.99/lb (Dec 22 email)
-- [ ] Breakfast sausage, patties or links — 1.5 lb (brunch) — ~$8.00
+- [ ] Breakfast sausage, patties or links — 1 1/4 lb (brunch) — ~$6.50
 
 ## Dairy & Eggs
 - [ ] Lactaid whole milk — 4 cups: 2 French toast + 2 mac; half gallon — ~$4.00
 - [ ] Eggs — 8 large: 6 French toast + 2 mac; 1 dozen or 18 ct — ~$5.50
-- [ ] Unsalted butter — 15 tbsp: 5 French toast + 8 mac + 2 tenderloin; 1 lb — ~$5.50
+- [ ] Unsalted butter — 14 1/2 tbsp: 5 French toast + 8 mac + 1 1/2 tenderloin; 1 lb — ~$5.50
 - [ ] Extra-sharp cheddar — 16 oz, 4 cups shredded (mac) — ~$5.50
 - [ ] Colby Jack — 8 oz, 2 cups shredded (mac) — ~$3.00
-- [ ] Parmesan — ~5 oz, 1 1/2 cups grated, optional (salad) — ~$6.00
+- [ ] Parmesan — ~4 oz, 1 cup + 2 tbsp grated, optional (salad) — ~$5.00
 
 ## Bakery
 - [ ] French bread — 1 large loaf; buy it Dec 23 so it goes stale (French toast) — ~$4.00
-- [ ] Rolls — 1–2 packs, optional (for the sliced beef) — ~$5.00
+- [ ] Rolls — 1 pack, optional (for the sliced beef) — ~$5.00
 
 ## Dry Goods & Pantry
 - [ ] Elbow macaroni — 1 lb (mac) — ~$2.00
-- [ ] Sliced almonds — 2 cups, ~8 oz (salad) — ~$6.00
+- [ ] Sliced almonds — 1 1/2 cups, ~6 oz (salad) — ~$4.50
 - [ ] Light brown sugar — 3/4 cup (French toast) — ~$2.50
 - [ ] Horseradish sauce — 1 jar (tenderloin) — ~$4.00
-- [ ] Extra-virgin olive oil — 1 1/2 cups (salad); buy a bottle unless you have that much — ~$12.00
+- [ ] Extra-virgin olive oil — 1 cup + 2 tbsp (salad); buy a bottle unless you have that much — ~$12.00
 
 ## Check at home first
-- Garlic (4 cloves), kosher salt, black pepper
+- Garlic (3 cloves), kosher salt, black pepper
 - Vanilla (1 1/2 tsp), cinnamon (1 1/2 tsp), maple syrup
-- Soy sauce (1 tbsp), Worcestershire (2 tsp), granulated sugar (1 tsp)
+- Soy sauce (3/4 tbsp), Worcestershire (1 1/2 tsp), granulated sugar (3/4 tsp)
 - Brown sugar left over from Dec 12
 
 ## If the Thanksgiving mac was the Velveeta one
