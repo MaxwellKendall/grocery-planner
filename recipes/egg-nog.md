@@ -21,4 +21,10 @@ source: NYT Cooking, "Egg Nog" # ? from Max's screenshot; exact URL not known
 
 ## Instructions
 
-<!-- ? The screenshot cuts off the steps. Add them from the NYT page. -->
+<!-- ? Not the NYT method: the screenshot cut it off. These steps are adapted from the American Egg Board (https://www.incredibleegg.org/recipe/holiday-egg-nog/) to the NYT amounts. Untested combination. -->
+
+1. Beat yolks with 1/2 cup sugar about 2 min, until pale. Refrigerate whites.
+2. Warm milk, cream and some grated nutmeg to about 130°F.
+3. Whisk 2-3 ladles of milk into the yolks, return to the pot, and stir over medium-low about 15 min, to 180°F. Don't boil. Strain.
+4. Whip whites with 1/4 cup sugar to medium peaks; whisk into the hot egg nog. Whites don't fully cook: use pasteurized eggs, or skip them and stir in the sugar.
+5. Stir in the liquor. Chill 2-3 hr or overnight. Shake, top with nutmeg. Keeps 3 days.
